@@ -1008,7 +1008,7 @@ span:last-child {
   .navbar-left,
   .navbar-center,
   .navbar-right {
-    display: none;
+    display: none !important;
   }
 
   /* Show navigation when mobile menu is open */
